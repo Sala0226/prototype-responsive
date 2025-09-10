@@ -1,0 +1,317 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+/* NAVBAR */
+nav{
+    font-size: smaller;
+}
+.navbar1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15vw;
+    background-color: black;
+    color: rgb(208, 205, 205);
+    padding: 1vw;
+    text-transform: uppercase;
+
+.first-ul{
+    display: flex;
+    gap: 2vw;
+    text-decoration: none;
+}
+.first-ul li{
+    list-style: none;
+}
+.list-white{
+    color: white;
+}
+}
+
+.navbar2{
+    display: flex;
+    justify-content: space-evenly ;
+    align-items: center;
+    gap: 15vw;
+    padding: 2vw;
+    position: relative;
+
+.second-ul{
+    display: flex;
+    gap: 1vw;
+    text-decoration: none;
+}
+.second-ul li{
+    list-style: none;
+    font-weight: bold;
+    border-right: 1px solid gainsboro;
+    height: 3vw;
+    margin-top: -2vw;
+    padding-right: 1vw;
+    padding-top: 1vw;
+
+}
+}
+
+.logo{
+  font-family: "Sirivennela", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 1.8rem;
+  margin-right: 80vw;
+  color: white;
+  background-color: rgb(255, 106, 0);
+  padding: 2vw;
+  position: absolute;
+  top: -3vw;
+}
+
+.icons{
+    border-right: 1px solid gainsboro;
+    height: 3vw;
+    margin-top: -2vw;
+    padding-right: 1vw;
+    padding-top: 1vw;
+
+.fa-solid{
+    border-left: 1px solid gainsboro;
+    height: 3vw;
+    margin-top: -2vw;
+    padding: 1vw;
+    padding-top: 1vw;
+} 
+
+sup{
+    font-family: sans-serif;
+    color: white;
+    width: 5vw;
+    height: 2vh;
+    padding-left: 2px;
+    padding-right: 2px;
+    border-radius: 50%;
+    font-size: 9px;
+    background-color: rgb(255, 106, 0) ;
+}
+}
+
+/* Section Hero */
+section{
+    width: 100%;
+    min-height: 300px;
+}
+.hero{
+    background-image: url("images/basket.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+  
+  
+}
+.puma{ 
+   font-family: "Sirivennela", sans-serif;
+   text-align: center;
+   padding-top: 5%;
+}
+.barre{
+   width: 4vw;
+   height: 1vh;
+   border-radius: 1vw;
+   background-color: rgb(255, 106, 0) ;
+   margin-left: 47%;
+   margin-top: 1%;
+}
+.contenu{
+    color: whit;
+    text-align: center;
+    padding-top: 5%;
+}
+h1{
+    text-transform: capitalize;
+    font-size: 2.2rem;
+}
+p{
+    font-size: smaller;
+}
+.bouton{
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: small;
+    padding: 10px 20px;
+    border: 2px solid;
+    width: 14%;
+    margin: auto;
+    margin-top: 5%;
+}
+.dots{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+    padding-bottom: 5%;
+    gap: 2vw;
+}
+.one{
+    width: 4px;
+    height: 4px;
+    border: 1px solid;
+    border-radius: 50%;
+    background-color: black;
+}
+.two{
+    width: 8px;
+    height: 8px;
+    border: 1px solid;
+    border-radius: 50%;
+    background-color: black; 
+}
+
+/* Section End */
+.end{
+    background-color: rgba(128, 128, 128, 0.29);
+    position: relative;
+    margin-bottom: 2vw;
+}
+.contenu-photos{
+    display: flex;
+    margin-left: 25vw;
+    position: absolute;
+    margin-top: -2vw;
+}
+.photo1{
+    width: 25vw;
+    height: 32vh;
+    background-image: url("images/montre.jpg");
+    background-position: right;
+    background-color: rgb(255, 106, 0);
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding: 4vw;
+   
+}
+fieldset{
+    width: 20vw;
+    height: 24vh;
+    margin-top: -12%;
+    margin-left: -3vw;
+}
+.photo2{
+    width: 25vw;
+    height: 32vh;
+    background-image: url("images/basket.jpg");
+    background-color: rgba(255, 247, 247, 0.689);
+    background-size: contain;
+    background-position: top;
+    background-repeat: no-repeat;
+    padding: 4vw;
+   
+}
+.spans{
+    margin-left: -2px;
+}
+.spans > span{
+    font-size: 6px;
+    font-weight: bold;
+}
+h3{
+    text-align: center;
+   
+}
+.bloq{
+    margin-top: 23%;
+    margin-left: 45%;
+    font-size: large;
+    position: absolute;
+}
+
+/* Media queries */
+@media(max-width:768px) {
+    /* NAVBAR */
+nav{
+    font-size: small;
+}
+.navbar1{
+    display: flex;
+    flex-direction: column;
+    padding: 1vw;
+   
+
+.first-ul{
+    display: flex;
+    text-decoration: none;
+}
+}
+
+.navbar2{
+    display: flex;
+   flex-direction: column;
+    position: relative;
+    top: 12vw;
+.second-ul{
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+   
+}
+
+}
+.logo{
+  top: -46px;
+  left: 35%;
+}
+
+.bouton{
+    width: 28%;
+}
+.puma{ 
+   margin-top: 15%;
+}
+.contenu-photos{
+    display: flex;
+    flex-direction: column;
+}
+.photo1{
+    width: 60vw;
+    height: 64vh;
+    padding: 14vw;
+   
+}
+fieldset{
+    width: 48vw;
+    margin-top: -10%;
+    color: rgb(195, 199, 199);
+    margin-bottom: 25%;
+}
+.photo2{
+    width: 60vw;
+    height: 44vh;
+    padding-top: 10vw;
+    padding-bottom: 0;
+    
+}
+
+.end{
+    min-height: 900px;
+}
+
+.spans > span{
+    font-size: 6px;
+    font-weight: bold;
+    color: rgb(85, 93, 93);
+
+}
+.bloq{
+    margin-top: 230vw;
+    margin-left: 37%;
+    
+}
+
+}
+
